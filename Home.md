@@ -1,1 +1,1 @@
-Welcome to the jamsession wiki!
+<center>**# Welcome to the _jamsession_ wiki!**<center>
