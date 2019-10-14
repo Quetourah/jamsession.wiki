@@ -40,6 +40,25 @@
     * He as a music enthusiast want to develop awesome music and publish this music online.
     * He eventually wants to make a band using the jam session app by connecting to other people and perform as a band to showcase it to the world. 
 
-## User Persona 3
+## User Persona | Quetourah
+
+<img src="https://campuspro-uploads.s3-us-west-2.amazonaws.com/8ea72aa7-81d7-4368-8c24-126bb9b5287e/98e2a0f0-1d99-4e03-8f5a-3110d44bbacd/person.jpg" width = 200>
+
+> Name: Verena Rotner
+> Age: 39
+> Job: Music Chief Executive
+> Salary: $3 Million/year
+> Location: New York City/ Los Angeles
+> About:
+> * Attends music festivals for fun and work
+> * Sits on board for scholarship her company offers to talented, underprivileged music students
+> * a classical music fanatic
+## Struggles:
+> 1. Finding artists with fresh, new ideas
+> 2. Finding diverse artists to sign
+> 3. Concerned about theft of her artists' work on public collaborative platform
+> 4. Staying profitable in the streaming era
+> 5. Standing out and differentiating the company's brand and artists
+
 
 ## User Persona 4
