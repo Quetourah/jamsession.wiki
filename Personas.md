@@ -1,6 +1,7 @@
 # User Personas
 
-## User Persona | By Excel  
+## User Persona | By Excel
+  
 <img src="https://campuspro-uploads.s3-us-west-2.amazonaws.com/8ea72aa7-81d7-4368-8c24-126bb9b5287e/38846167-0364-4ed2-803a-8ab3611d7b05/nonexistent_jeffrey_bloom.jpg" width=200>
 
 > Name: Jeffrey Bloom  
@@ -23,7 +24,21 @@
         - Music hobbyists want to collaborate with people in real-time to jam with other people
         - Real-time streaming session might be a bit too difficult to implement.
 
-## User Persona 2
+## User Persona | Baivab
+
+# Ron the Enthusiast
+
+<img src="https://campuspro-uploads.s3-us-west-2.amazonaws.com/8ea72aa7-81d7-4368-8c24-126bb9b5287e/89d466a7-4fe5-46f9-a027-5e1f3fc66b9b/Ron.jpg" width="200">
+
+- Name: Ron Jackson
+- Job: Economist/ Music Enthusiast
+- Location: Stuart, Florida
+- Income: $80,000 / year
+- Stories
+    * Ron as a learner is seeking to improve his music alongside coding skills using the jam session app.
+    * He as a collaborator looks forward to collaborate with other users so he can learn as well as help other people learn what he has to offer.
+    * He as a music enthusiast want to develop awesome music and publish this music online.
+    * He eventually wants to make a band using the jam session app by connecting to other people and perform as a band to showcase it to the world. 
 
 ## User Persona 3
 
