@@ -2,7 +2,7 @@
 
 ## User Persona | By Excel
   
-<img src="https://campuspro-uploads.s3-us-west-2.amazonaws.com/8ea72aa7-81d7-4368-8c24-126bb9b5287e/38846167-0364-4ed2-803a-8ab3611d7b05/nonexistent_jeffrey_bloom.jpg" width=200>
+<img src="https://github.com/Quetourah/jamsession/blob/master/images/wiki/jeffrey_bloom.jpg" width=200>
 
 > Name: Jeffrey Bloom  
 > Description: Computer Science Major / Music Enthusiast / College Student  
@@ -42,7 +42,7 @@
 
 ## User Persona | Quetourah
 
-<img src="https://campuspro-uploads.s3-us-west-2.amazonaws.com/8ea72aa7-81d7-4368-8c24-126bb9b5287e/98e2a0f0-1d99-4e03-8f5a-3110d44bbacd/person.jpg" width = 200>
+<img src="https://github.com/Quetourah/jamsession/blob/master/images/wiki/person.jpg" width = 200>
 
 > Name: Verena Rotner
 > Age: 39
