@@ -49,3 +49,15 @@
     * Add a download function for the source code
 30. As an artist, I want to be able to invite friends to collaborate with me on a session so that we can work together as frictionless as possible.
     * Add an invite function through a link
+
+## Yan Feng
+31. As a user, I want to connect with fellow musicians so that I can create music.
+32. As a developer, I want to provide a functional and intuitive interface so that our users can use it without trouble.
+33. As a developer, I want to protect my platform from hackers so that I can keep my user's information safe.
+34. As an admin, I want to be able to access user's information so that I can resolve issues if necessary.
+35. As a user, I want to be able to chat with other users on the platform so that I can discuss about music.
+36. As a user, I want to be able to add friends so that I can keep in touch with new friends I make on this platform.
+37. As a user, I want to be able to report other users so that I can report other users if they are being inappropriate.
+38. As an admin, I want to be able to manage users' reports so that I can investigate about the issue.
+39. As an admin, I want to be able to give users warnings if they have too many reports so that I can regulate the platform.
+40. As an admin, I want to be able to post information about relevant events happening so that I can allow more activities for users.
