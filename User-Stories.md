@@ -1,0 +1,51 @@
+# Jamsession User Stories
+
+## Baivab
+
+1. As a composer I want to be ensured that my work that is being shared on the web is safe so that no confusion occurs later.
+2.  As a user I want to have access to already composed music so I can listen to them in real time without inconsistency.
+3.  As a user I want to learn how to live code music so that I can create music using this web app.
+4. As a composer I want to create private or public sessions so that I can keep my private sessions secure.
+5.  As a group of composers we want to create a band inside the app so that the generated music is under the band not a specific person.
+6. As an owner of a private session I want to have full access of users being invited to the session so that the session is conducted in a peaceful manner.
+7. As a user I want to rate the publicly available music so that they have some sort of ranking. 
+8.  As a composer I want to have access to the lyrics posted by lyricist so that they can be combined to produce a fine piece of music.
+9.  As a producer I want access to all the music composed with permission to take it to production,so that music can be published.
+ 
+## Quetourah 
+
+11. As an artist, I want the ability to copyright my work to protect it from theft.
+12. As a musician, I want access to tools that allow me to make music with lower costs.
+13. As a learner, I want the ability to track my progress to show how much I know.
+14.As a learner I want a certificate to showcase my skills.
+15.As a producer, I want to checkout projects anonymously first to protect me from spam.
+16.   As a lyricist, I want to share my work so that I can collaborate with composers.
+17.  As a user, I want the ability to keep some of my work private to have control over what I share.
+18.  As an artist, I want the ability to create simultaneously with another artist to create excellent work.
+19. As a user, I want the ability to connect with other users to grow my network.
+20.  As a user, I want to create an artist name to protect my privacy.
+
+## Excel
+
+21. As a player, I want to be able to interact with other players in real time so that we can wirelessly collaborate.
+    * Look into real time data streaming, something like websockets
+22. As a musician, I want to be able to save my sessions so that I can further edit and tweak my music piece.
+    * Add the ability to download and export saved songs
+23. As a programmer, I want to be able to use my favorite language so that I can also practice my programming skills.
+    * Add a console like structure, similar to https://playcode.io/online-javascript-editor 
+    * Add support to top 5 languages such as JS, Python, Java, C++?
+24. As an up-and-coming artist, I want to be able to share my pieces so that I can get more followers
+    * Add the ability to share on Facebook and Twitter
+25. As a music label, I want to know who are the popular artists so that we can make a deal with them
+    * Add a ranking system on the artists on the platform
+26. As an advertiser, I want to know the user metadata so that we can target them with the appropriate advertisements
+ Store user data on user profiles
+ Have an admin dashboard to search through users
+27. As a producer, I want to notify my fans about my new releases so that they can see my new projects.
+    * Add a notification system to users
+28. As a coder, I want to know if I am writing the wrong syntax for a specific language
+    * Add a linter support
+29. As a coder, I want to export my source code so that I can share it somewhere else
+    * Add a download function for the source code
+30. As an artist, I want to be able to invite friends to collaborate with me on a session so that we can work together as frictionless as possible.
+    * Add an invite function through a link
