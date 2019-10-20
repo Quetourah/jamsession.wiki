@@ -36,7 +36,7 @@
 - Income: $80,000 / year
 - Stories
     * Ron as a learner is seeking to improve his music alongside coding skills using the jam session app.
-    * He as a collaborator looks forward to collaborate with other users so he can learn as well as help other people learn what he has to offer.
+    * He as a collaborator looks forward to collaborating with other users so he can learn as well as help other people learn what he has to offer.
     * He as a music enthusiast want to develop awesome music and publish this music online.
     * He eventually wants to make a band using the jam session app by connecting to other people and perform as a band to showcase it to the world. 
 
@@ -45,20 +45,18 @@
 <img src="https://github.com/Quetourah/jamsession/blob/master/images/wiki/person.jpg" width = 200>
 
 > Name: Verena Rotner
-> Age: 39
-> Job: Music Chief Executive
-> Salary: $3 Million/year
+> Age: 24
+> Job: Music Engineer
+> Salary: $100,000 /year
 > Location: New York City/ Los Angeles
 > About:
 > * Attends music festivals for fun and work
-> * Sits on board for scholarship her company offers to talented, underprivileged music students
-> * a classical music fanatic
+> * Has several sides projects on her Github account
+> * likes live-coding music
 ## Struggles:
-> 1. Finding artists with fresh, new ideas
-> 2. Finding diverse artists to sign
-> 3. Concerned about theft of her artists' work on public collaborative platform
-> 4. Staying profitable in the streaming era
-> 5. Standing out and differentiating the company's brand and artists
+> 1. Finding other people to collaborate with because of her demanding job
+> 2. Learning on her own with limited time and no one to help for her weird break hours
+> 3. Keeping all of her work in one place 
 
 
 ## User Persona | Yan Feng
