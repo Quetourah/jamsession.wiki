@@ -9,3 +9,4 @@
 - [ ] Find people would be interested in this
 - [ ] Come up with at least one idea for the sign up/in pages
 - [ ] Code first draft of sign up/in pages
+- [ ] Draft first of database schema
