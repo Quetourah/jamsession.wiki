@@ -10,7 +10,6 @@
 > 1. Concerned with practicing his coding skills
 > 2. Has to work during the semester, has little time to jam with friends
 > 3. Passionate about exploring different mediums of music
-> 4. Wonders if there's an easy way to meet other enthusiasts given his busy schedule
 
 ## Javelin Board
 1. Potential User 1
