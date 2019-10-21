@@ -2,15 +2,17 @@
 
 ## Baivab
 
-1. As a composer I want to be ensured that my work that is being shared on the web is safe so that no confusion occurs later.
-2.  As a user I want to have access to already composed music so I can listen to them in real time without inconsistency.
-3.  As a user I want to learn how to live code music so that I can create music using this web app.
-4. As a composer I want to create private or public sessions so that I can keep my private sessions secure.
-5.  As a group of composers we want to create a band inside the app so that the generated music is under the band not a specific person.
-6. As an owner of a private session I want to have full access of users being invited to the session so that the session is conducted in a peaceful manner.
-7. As a user I want to rate the publicly available music so that they have some sort of ranking. 
-8.  As a composer I want to have access to the lyrics posted by lyricist so that they can be combined to produce a fine piece of music.
-9.  As a producer I want access to all the music composed with permission to take it to production,so that music can be published.
+1. As a composer, I want to be ensured that my work that is being shared on the web is safe so that no confusion occurs later.
+2. As a user, I want to have access to already composed music so I can listen to them in real-time without inconsistency.
+3. As a user, I want to learn how to live code music so that I can create music using this web app.
+4. As a composer, I want to create private or public sessions so that I can keep my private sessions secure.
+5. As a group of composers, we want to create a band inside the app so that the generated music is under the band, not a specific person.
+6. As an owner of a private session, I want to have full access to users being invited to the session so that the session is conducted in a peaceful manner.
+7. As a user, I want to rate the publicly available music so that they have some sort of ranking. 
+8. As a user, I want to see which are the most viewed and liked music so that I can listen to those.
+9. As a composer, I want to see active session going on in real-time so I can test out the music I created
+10. As a composer, I want to have the ability to live stream my session so I can share it to other people in real-time.
+
  
 ## Quetourah 
 
