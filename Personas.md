@@ -33,6 +33,7 @@
 - Job: Economist/ Music Enthusiast
 - Location: Stuart, Florida
 - Income: $80,000 / year
+- Background: Ron is an economist based on Florida and has been involved in live coding for 2 years. He does live coding when he is free and has been using FoxDot and Supercollider to do this in his computer. He wants to get this experience in the form of web and collaborate with other live coders, he is looking forward into Jam Session App. 
 - Stories
     * Ron as a composer wants to showcase his live coding skills using the jam session app.
     * He as a collaborator looks forward to collaborating with other users so he can work with multiple people.
