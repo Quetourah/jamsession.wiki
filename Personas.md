@@ -34,8 +34,8 @@
 - Location: Stuart, Florida
 - Income: $80,000 / year
 - Stories
-    * Ron as a learner is seeking to improve his music alongside coding skills using the jam session app.
-    * He as a collaborator looks forward to collaborating with other users so he can learn as well as help other people learn what he has to offer.
+    * Ron as a composer wants to showcase his live coding skills using the jam session app.
+    * He as a collaborator looks forward to collaborating with other users so he can work with multiple people.
     * He as a music enthusiast want to develop awesome music and publish this music online.
     * He eventually wants to make a band using the jam session app by connecting to other people and perform as a band to showcase it to the world. 
 
