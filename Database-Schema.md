@@ -18,3 +18,12 @@ This page will reflect on how the project database schema will look for each cla
 1. `collaborators`
     1. References Users_id
 
+### Source Code
+1. `id`
+1. `name`
+1. `created_by`
+    1. References Users_id
+1. `collaborators`
+    1. References Users_id
+
+
