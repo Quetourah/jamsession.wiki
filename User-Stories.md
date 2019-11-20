@@ -63,3 +63,4 @@
 38. As an admin, I want to be able to manage users' reports so that I can investigate about the issue.
 39. As an admin, I want to be able to give users warnings if they have too many reports so that I can regulate the platform.
 40. As an admin, I want to be able to post information about relevant events happening so that I can allow more activities for users.
+41. As a user, I want to have a profile page that has my basic personal information so other's can know about me.
