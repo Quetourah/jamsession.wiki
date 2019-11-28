@@ -7,3 +7,5 @@ Formatting queries and mutations: [https://scotch.io/tutorials/graphql-api-with-
 - Foo Bar Config example: [https://github.com/mavi888/web-client-appsync-test/blob/master/src/index.js](https://github.com/mavi888/web-client-appsync-test/blob/master/src/index.js)
 
 - AWS react: https://aws-amplify.github.io/docs/js/react
+
+- OPENGraphQL: https://medium.com/open-graphql/create-a-multiuser-graphql-crud-l-app-in-10-minutes-with-the-new-aws-amplify-cli-and-in-a-few-73aef3d49545
