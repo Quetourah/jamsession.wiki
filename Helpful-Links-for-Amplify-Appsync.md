@@ -8,4 +8,6 @@ Formatting queries and mutations: [https://scotch.io/tutorials/graphql-api-with-
 
 - AWS react: https://aws-amplify.github.io/docs/js/react
 
+-Amplify Examples: https://aws-amplify.github.io/amplify-js/api/#examples
+
 - OPENGraphQL: https://medium.com/open-graphql/create-a-multiuser-graphql-crud-l-app-in-10-minutes-with-the-new-aws-amplify-cli-and-in-a-few-73aef3d49545
