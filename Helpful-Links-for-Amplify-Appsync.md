@@ -14,3 +14,4 @@ Formatting queries and mutations: [https://scotch.io/tutorials/graphql-api-with-
 - OPENGraphQL: https://medium.com/open-graphql/create-a-multiuser-graphql-crud-l-app-in-10-minutes-with-the-new-aws-amplify-cli-and-in-a-few-73aef3d49545
 
 - Only allow users to see their own items: https://docs.aws.amazon.com/appsync/latest/devguide/security-authorization-use-cases.html
+  * https://medium.com/@dabit3/tackling-user-authorization-in-graphql-with-aws-appsync-7886aef60b4a
