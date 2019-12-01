@@ -1,8 +1,9 @@
 Formatting queries and mutations: [https://scotch.io/tutorials/graphql-api-with-aws-and-use-with-react#toc-integration-with-react](https://scotch.io/tutorials/graphql-api-with-aws-and-use-with-react#toc-integration-with-react)
 
-- gists from tutorial: [https://gist.github.com/dabit3/6759e9f70ad17790fc9c9c5c0f933b53](https://gist.github.com/dabit3/6759e9f70ad17790fc9c9c5c0f933b53)
+- gists from tutorial: [https://gist.github.com/dabit3/6759e9f70ad17790fc9c9c5c0f933b53]      
+(https://gist.github.com/dabit3/6759e9f70ad17790fc9c9c5c0f933b53)
 
-- [https://gist.github.com/dabit3/dc48bad13bdc92419f47a9509a95c538](https://gist.github.com/dabit3/dc48bad13bdc92419f47a9509a95c538)
+  - [https://gist.github.com/dabit3/dc48bad13bdc92419f47a9509a95c538](https://gist.github.com/dabit3/dc48bad13bdc92419f47a9509a95c538)
 
 - Foo Bar Config example: [https://github.com/mavi888/web-client-appsync-test/blob/master/src/index.js](https://github.com/mavi888/web-client-appsync-test/blob/master/src/index.js)
 
