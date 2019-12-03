@@ -15,3 +15,5 @@ Formatting queries and mutations: [https://scotch.io/tutorials/graphql-api-with-
 
 - Only allow users to see their own items: https://docs.aws.amazon.com/appsync/latest/devguide/security-authorization-use-cases.html
   * https://medium.com/@dabit3/tackling-user-authorization-in-graphql-with-aws-appsync-7886aef60b4a
+
+-AWS AppSync Resources Page: https://aws.amazon.com/appsync/resources/
