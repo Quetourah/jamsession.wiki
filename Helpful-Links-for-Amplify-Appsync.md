@@ -17,3 +17,5 @@ Formatting queries and mutations: [https://scotch.io/tutorials/graphql-api-with-
   * https://medium.com/@dabit3/tackling-user-authorization-in-graphql-with-aws-appsync-7886aef60b4a
 
 -AWS AppSync Resources Page: https://aws.amazon.com/appsync/resources/
+
+-Take a look: https://dev.to/gaels/an-alternative-to-handle-global-state-in-react-the-url--3753
